@@ -1,0 +1,4 @@
+LIBRARY QuickFormatShell
+EXPORTS
+    DllCanUnloadNow     PRIVATE
+    DllGetClassObject   PRIVATE
